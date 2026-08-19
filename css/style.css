@@ -1,0 +1,429 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+nav div a {
+  text-decoration: none;
+  color: white;
+  /* background-color: aqua; */
+  padding: 5px;
+}
+
+nav div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(9, 9, 9);
+  padding: 15px 40px;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+a:hover {
+  color: red;
+}
+
+nav div li:last-child a {
+  background-color: orangered;
+  /* tb  lr */
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+nav div li:last-child a:hover {
+  color: rgb(12, 218, 173);
+  background-color: rgb(230, 186, 170);
+}
+
+nav h2 {
+  color: white;
+}
+
+.active {
+  text-decoration: underline rgb(211, 22, 22) double;
+}
+h1 {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+.hero {
+  background-color: aquamarine;
+  height: 90vh;
+  background-image: url("../images/Banner.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.hero button {
+  background-color: red;
+  color: white;
+  /* tb   lr */
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: darkred;
+}
+
+.video-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  gap: 50px;
+}
+
+.video-text {
+  flex: 1;
+}
+
+.video-box {
+  flex: 1;
+}
+
+.video-box video {
+  width: 100%;
+  border-radius: 25px;
+}
+
+.video-text h2 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.video-text p {
+  font-size: 18px;
+  color: rgb(96, 86, 86);
+}
+
+.about {
+  text-align: center;
+  background-color: aqua;
+  /*       tb   lr */
+  padding: 60px 20px;
+  background-color: #dedbdb;
+}
+
+.about p {
+  max-width: 700px;
+  /* background-color: aqua; */
+  line-height: 1.6;
+  margin: auto;
+}
+
+.card {
+  background-color: rgb(242, 243, 243);
+  /* border: 2px solid black; */
+  padding: 15px;
+  text-align: center;
+  /*  horizonal  vertical blur spread  */
+  box-shadow: 0px 0px 10px 0px rgb(110, 80, 80);
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+}
+
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  /* border: 2px solid black; */
+  padding: 20px;
+}
+
+.icon-box {
+  min-width: 100px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.icon-box img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid rgb(227, 191, 125);
+  padding: 5px;
+}
+
+.category-icons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  overflow: auto;
+  border: 2px solid rebeccapurple;
+}
+
+.icon-box p {
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+.icon-box img:hover {
+  /*  skew(ndeg)   rotate(ndeg) translate(12px, 12px) */
+  transform: scale(1.1);
+  border-color: black;
+  transition: 0.5s;
+}
+
+.box {
+  background-color: red;
+  width: 500px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  background-color: aqua;
+  width: 50px;
+  height: 50px;
+}
+
+.circle:hover {
+  transform: skew(30deg);
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+table {
+  width: 70%;
+  border-collapse: collapse;
+  background-color: rgb(231, 238, 238);
+
+  border-radius: 20px;
+  margin: auto;
+  overflow: hidden;
+  margin-top: 40px;
+}
+
+thead {
+  background-color: red;
+  color: white;
+}
+
+th,
+td {
+  text-align: center;
+  padding: 20px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #c37676;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.item img {
+  width: 70px;
+  height: 70px;
+  border-radius: 15px;
+}
+
+.remove {
+  background-color: red;
+  border: none;
+  color: white;
+  /* tb lr */
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.remove:hover {
+  background-color: darkred;
+}
+
+.grand-total td {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.grand-total button {
+  background-color: red;
+  border: none;
+  color: white;
+  /* tb lr */
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.grand-total button:hover {
+  background-color: darkred;
+}
+
+.qty-box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.qty-box span {
+  font-weight: bold;
+  min-width: 20px;
+}
+
+.auth-container{
+
+height: 100vft;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(red, yellow)
+}
+
+auth-box{
+background-color: white
+padding: 35px;
+border-radius: 10px;
+width: 320px;
+text-align: center;
+box-shadow: 0 9px 26px, yellow; 
+}
+
+
+.auth-box input
+{
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0px; 
+  border: 1px soloid gray;
+  border-radius: 32px;
+
+}
+.auth-box input: focus{
+    border-color: orange;
+}
+
+.auth-box button{
+  width: 100%
+  padding: 10px;
+  background-color: rgb(245, 162, 46)
+  color: white;
+  border: none;
+  border-radius: 15px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.auth-box {
+  color: red 
+  text-decoration: none;
+}
+
+.deals page
+{
+  padding: 40px;
+  background-color: bisque;
+}
+.deal .hero
+{
+background: linear-gradient(green,yellow, red)
+text align: center;
+color: white;
+padding: 20px;
+border radius: 20px;
+margin bottom: 35px;
+}
+
+.deal hero h1
+{
+  font-size: 40px;
+}
+.section--title
+{
+/*  top-left-right bottom*/
+margin: 20px 0px 20px;
+font-size: 20px;
+}
+
+.combo section
+{
+  padding:40px;
+  background-color:beige
+}
+
+.combo container
+{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.combo card img
+{
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.combo-card
+{
+  background-color:white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 20px solid rgb(231, 221, 221);
+  /*    h  v b color */
+  box-shadow: 0px 0px 10px black;
+  transition: 0.03s;
+
+}
+
+.combo card h4
+{
+  text-decoration: 2px double line-through red;
+  margin-right: 10px;
+}
+
+.button{
+  width: 100%
+  padding: 10px;
+  background-color: rgb(245, 162, 46);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.button: hover
+{
+  background-color: darkred;
+}
+
+.combo-card:hover
+{
+             translate 
+  transform: scale(1.01);
+}
