@@ -427,3 +427,16 @@ font-size: 20px;
              translate 
   transform: scale(1.01);
 }
+
+.deals container
+{
+  display: grid;
+
+}
+
+.deal card
+{
+  background-color: white;
+  padding: 20px;
+  
+}
