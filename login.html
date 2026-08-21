@@ -1,63 +1,83 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
+    <head>
+        <meta charset = "UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+        <title>Login</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="shortcut icon" href="Images/favicon.png" type="images/x-icon">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Playwrite+GB+J+Guides:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <!-- Header -->
-    <header>
-      <nav>
-        <div>
-          <img
-            src="images/logo.png"
-            alt="Logo"
-            width="100px"
-            title="BiteBox logo"
-          />
-          <ul>
-            <li><a href="index.html" class="active">Home</a></li>
-            <li><a href="menu.html">Menu</a></li>
-            <li><a href="biteDeals.html">Bite Deals</a></li>
-            <li>
-              <a href="cart.html"
-                >Cart <i class="fa-solid fa-cart-shopping"></i
-              ></a>
-            </li>
-            <li>
-              <a href="login.html"
-                >Login <i class="fa-solid fa-right-to-bracket"></i
-              ></a>
-            </li>
-          </ul>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <!-- Header Section -->
+        <header> 
+            <nav>
+                <div>
+                    <h2>Bite<span style="color :rgba(236, 84, 84, 0.884);">Box</span></h2>
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="Menu.html">Menu</a></li>
+                        <li><a href="BiteDeals.html">BiteDeals</a></li>
+                        <li><a href="Cart.html">Cart <i class="fa-solid fa-cart-shopping"></i></a></li>
+                        <li><a href="Login.html "class="active">Login <i class="fa-solid fa-right-to-bracket"></i></a></li>
+                    </ul>
+                </div>
+            </nav>
+            
+        </header>
+            <!-- Login> -->
+             <section class="auth-container">
+                <div class="auth-box">
+                    <h2>Login to Bite<span>Box</span></h2>
+
+                    <form action="">
+                        <input type="email" required placeholder="Please Enter youe email">
+                        <input type="password" required placeholder="Please Enter your password">
+                        <button type="submit">Login</button>
+                    </form>
+                    <p><a href="signup.html">Forgot Password</a></p>
+                    <p>Don't have an account ?? <a href="signup.html">Signup</a></p>
+                </div>
+             </section>
+        </section>
+        <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>Bite <span>Box</span></h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+            </div>
+            <div class="footer-box">
+                <H3>Quick Links</H3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="biteDeals.html">Deals</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>Email: priyanka.vibhute@itvedant.com</p>
+                <p>Phone No: 787545544555</p>
+            </div>
+            <div class="footer-box">
+                <h3>Follow us</h3>
+                <div class="special-icons">
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
         </div>
-      </nav>
-    </header>
 
-    <!-- Login -->
-    <section class="auth-container">
-      <div class="auth-box">
-        <h2>Login to Bite<span>Box</span></h2>
-
-        <form action="">
-            <input type="email" required placeholder="e.g. youremail@gmail.com">
-            <input type="password" placeholder="your password here" required>
-            <button type="submit">Login</button>
-        </form>
-        <p><a href="signup.html">Forgot password</a></p>
-        <p>Don't have an account ?? <a href="signup.html">Signup</a></p>
-
-      </div>
-    </section>
-  </body>
-</html>
+        <!-- Copyright Section -->
+        <div class="footer-bottom">
+            <p>BiteBox | All Rights Reserved</p>
+        </div>
+    </footer>
+    </body>
+    </html>

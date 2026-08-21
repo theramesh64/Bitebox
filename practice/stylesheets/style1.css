@@ -46,3 +46,20 @@ h1 {
 p{
   font-size:50px;
 }
+
+.input box
+{
+  outline color: red
+  outline width: 3px;
+  outline style: none;
+}
+
+.img container{
+  width: 600px;
+  height: 200px;
+  border: 2px solid black;
+}
+
+.img 
+
+
