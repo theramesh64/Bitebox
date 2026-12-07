@@ -332,8 +332,8 @@ cursor: pointer;
    display: flex;
    justify-content: center;
    align-items: center;
-   background:linear-gradient(270deg,red,yellow,rgb(199, 73, 241))
-}
+   background:linear-gradient(270deg,rgb(255, 9, 9), rgb(249, 249, 1), rgb(249, 13, 249))
+} 
 
 .auth-box{
  background-color: white;
