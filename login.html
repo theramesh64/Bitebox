@@ -17,7 +17,7 @@
         <header> 
             <nav>
                 <div>
-                    <h2>Bite<span style="color :rgba(236, 84, 84, 0.884);">Box</span></h2>
+                    <h2>Bite<span style="color :rgba(236, 84, 84, 0.833);">Box</span></h2>
                     <ul>
                         <li><a href="index.html" class="active">Home</a></li>
                         <li><a href="Menu.html">Menu</a></li>
@@ -35,10 +35,16 @@
                     <h2>Login to Bite<span>Box</span></h2>
 
                     <form action="">
-                        <input type="email" required placeholder="Please Enter youe email">
-                        <input type="password" required placeholder="Please Enter your password">
-                        <button type="submit">Login</button>
+                        <input type="email" id="email" required placeholder="Please Enter your email">
+                       <div> <input type="password" id="password" required placeholder="Please Enter your password"></div>
+                       <span style="position: absolute;top: 35%;right: 5%," onclick="toggleLogin()">
+                        <i> class= "fa-solid fa-eye"></i>
+
+                       </span>
+                        <button type="button" onclick="login()">Login</button>
                     </form>
+
+                    <p> id= "error" "error message"
                     <p><a href="signup.html">Forgot Password</a></p>
                     <p>Don't have an account ?? <a href="signup.html">Signup</a></p>
                 </div>
@@ -61,8 +67,8 @@
             </div>
             <div class="footer-box">
                 <h3>Contact</h3>
-                <p>Email: priyanka.vibhute@itvedant.com</p>
-                <p>Phone No: 787545544555</p>
+                <p>Email: rameshwartiwari07514@gmail.com</p>
+                <p>Phone No: 7304184372</p>
             </div>
             <div class="footer-box">
                 <h3>Follow us</h3>
@@ -79,5 +85,7 @@
             <p>BiteBox | All Rights Reserved</p>
         </div>
     </footer>
+
+    <script src="js/scripts.js"></script>
     </body>
     </html>

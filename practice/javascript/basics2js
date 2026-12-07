@@ -1,0 +1,16 @@
+const s1{
+    Name= "pradeep",
+    age= 24,
+    marks= 58,
+}
+
+console.log(s1)
+console.log(s1 marks)
+
+const s2{
+    Name= "Ramesh",
+    age= 23,
+    marks= 60,
+};
+
+s1.name= "amit"

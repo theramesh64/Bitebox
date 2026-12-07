@@ -1,0 +1,50 @@
+let restaurantname="Bitebox"
+let customer name=prompt{welocme to $ restaurantname is your name?');
+alert ('Hello $ {customer name), welcome to ${restaurantname}');
+
+let explore menu= confirm ("would you like to explore our menu? ");
+comsole.log(exploremenu);
+
+if(exploremenu)
+{
+    alert("Great! lets explore the Bitebox menu");
+}
+else
+{
+    alert("No problem you can explore the menu anytime,");
+}
+
+let pormpttext='Choose bitebox category: \n1:Pizza \n2: pasta \n3: Burger \n4: Desserts'
+let choice=prompt(prompttext)
+
+switch(choice)
+{
+    case "1":
+    alert("You selected Pizza");
+    break;
+
+    case"2":
+    alert("you selected pasta");
+    break;
+
+    case "3"
+    alert("ypou selected burger");
+    break;
+
+    case "4"
+    alert("you selected Desserts");
+    break;
+
+    inc
+
+
+}
+
+for(let i=1;i<=3; i++)
+{
+let food=prompt(" Enter your food item"+ i)
+let quantity=prompt('Enter quantity for ${food})
+console.log('${food} : $(quantity) Ordered'};
+
+
+}

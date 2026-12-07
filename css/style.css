@@ -33,7 +33,7 @@ a:hover{
 }
 
 nav div li:last-child a{
-    background-color: rgb(255, 136, 0);
+    background-color: rgb(217, 45, 36);
     /* Top-Bottom, Left-Right */
     padding: 3px 10px;
     border-radius: 10px;
@@ -45,7 +45,7 @@ nav div li:last-child a:hover{
 }
 
 nav h2{
-    color: white;
+    color: rgb(255, 255, 255);
 }
 
 .active{
@@ -53,7 +53,7 @@ nav h2{
 }
 
 .hero{
-    background-color:rgb(253, 118, 106);
+    background-color:rgb(253, 194, 106);
     height: 90vh;
     background: url("../Images/Banner.png");
     background-size:cover;
@@ -78,7 +78,7 @@ nav h2{
 }
 
 .hero button:hover{
-background-color:darkred;
+background-color:rgb(139, 42, 0);
 }
 
 .video-section{
@@ -138,13 +138,13 @@ background-color:darkred;
 }
 
 .card{
-    background-color: rgba(73, 82, 90, 0.185);
+    background-color: rgba(11, 9, 129, 0.185);
     /* border: 2px black; */
     
     text-align: center;
     padding: 8px;
-    box-shadow: 10px 10px 10px 0px gray; /*horizontal, vertical, blur, spread color */
-    border-radius: 10px
+    box-shadow: 10px 10px 10px 0px rgb(141, 101, 101); /*horizontal, vertical, blur, spread color */
+    border-radius: 30px;
     
 
 }
@@ -181,7 +181,7 @@ background-color:darkred;
     min-width: 100px;
     text-align: center;
     cursor: pointer;
-    
+      
 }
 
 .icon-box img{
@@ -196,15 +196,14 @@ background-color:darkred;
     display:flex;
     gap: 20px;
     justify-content: center;
-   align-items: center;
-   overflow: auto;
-   
+    align-items: center;
+    overflow: auto ;
+
 }
 
 .icon-box p{
    margin-top: 8px; 
    font-size: 16px;
-
 }
 
 .icon-box img:hover{
@@ -213,6 +212,13 @@ background-color:darkred;
     border-color: black;
     transition: 0.5s;
 }
+
+.circle:hover
+{
+    transform: skew(30deg);
+}
+
+
 
 header{
     position: sticky;

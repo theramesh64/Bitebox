@@ -1,0 +1,38 @@
+function welcome(name)
+{
+     console.log("welcome", name)
+}
+
+
+function square(n)
+{
+    console.log(n*n)
+}
+
+console.log(a+b)
+
+square(6)
+square(10)
+
+// square(5)
+
+function add(a, b) {
+    return a + b;
+
+    let ans1  =add (4,7),
+    let ans2  =add (2,3),
+    let ans3  =add (1,1),
+
+    console.log(ans1 + 100);
+    console.log(ans2 + 100);
+    console.log("Answer is, ans3");
+    comsole.log(add(5, 9)*2);
+
+    square(6);
+    square(10);
+
+// suqare (5)
+
+welcome("Pranay");
+welcome("roshni");
+

@@ -1,0 +1,30 @@
+```javascript
+function login() {
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+    const error = document.getElementById("error");
+
+    if (email === "admin@1234" && password === "1234") {
+        localStorage.setItem("Isloggedin", "true");
+        localStorage.setItem("user", email);
+
+        error.textContent = "";
+        alert("Login successful!");
+
+        // Redirect after successful login
+        window.location.href = "dashboard.html";
+    } else {
+        error.textContent = "Invalid email or password!";
+    }
+}
+
+function togglelogin()
+ { const passwordInput = document.getElementById("password");
+
+   if (passwordInput.type === "password")
+    { passwordInput.type = "text";
+    }
+    else
+         { passwordInput.type = "password";
+     }
+     }
