@@ -1,201 +1,277 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset = "UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale = 1.0">
-        <title>Login</title>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="shortcut icon" href="Images/favicon.png" type="images/x-icon">
-
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiteDeals | BiteBox</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js folder/auth.js"></script>
+    <script defer src="js folder/script.js"></script>
     </head>
-    <body>
-        <!-- Header Section -->
-        <header> 
-            <nav>
-                <div>
-                    <h2>Bite<span style="color :rgba(228, 79, 79, 0.884);">Box</span></h2>
-                    <ul>
-                        <li><a href="index.html" class="active">Home</a></li>
-                        <li><a href="Menu.html">Menu</a></li>
-                        <li><a href="BiteDeals.html">BiteDeals</a></li>
-                        <li><a href="Cart.html">Cart <i class="fa-solid fa-cart-shopping"></i></a></li>
-                        <li><a href="Login.html "class="active">Login <i class="fa-solid fa-right-to-bracket"></i></a></li>
-                    </ul>
-                </div>
-            </nav>
-            
-        </header>
-        <!-- Deals Section -->
-            <section class="deals-page">
+<body>
 
-                <!-- Hero box -->
-                 <div class="deal-hero">
+    <!-- Header Section -->
+    <header>
 
-                    <h1>BiteDeals</h1>
-                    <p>Save more on your favourite meals</p>
-                 </div>
+        <!-- Navigation Bar -->
+        <nav>
+            <a class="brand" href="index.html">Bite<span>Box</span> </a>
+            <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation" aria-expanded="false">&#9776;
+            </button>
 
-                 <!-- Combo Section -->
-                  <section class="combo-section">
-                    <h2 class="section-title">Today's  Combo Offer</h2>
+            <!-- Navigation Links -->
+            <ul>
+                <li><a href="index.html">Home</a></li>
 
-                    <div class="combo-container">
-                        <!-- Combo 1 -->
-                        <div class="combo-card">
-                            <img src="Images/Burger (1).png">
-                            <h3>Burger + Fries</h3>
-                            <p>Perfect Snack Combo</p>
-                            <h4><span>Rs.399</span>Rs.299</h4>
-                            <button class="button">Order Now</button>
+                <li>
+                    <a href="menu.html">Menu</a>
+                </li>
 
-                        </div>
+                <li>
+                    <a class="active" href="biteDeals.html">BiteDeals</a>
+                </li>
 
-                        <!-- Combo 2 -->
-                        <div class="combo-card">
-                            <img src="Images/Burger (1).png">
-                            <h3>Burger + Fries</h3>
-                            <p>Perfect Snack Combo</p>
-                            <h4><span>Rs.399</span>Rs.299</h4>
-                            <button class="button">Order Now</button>
+                <li>
+                    <a href="cart.html">
+                        Cart <span class="cart-count" data-cart-count>0</span>
+                    </a>
+                </li>
 
-                        </div>
+                <li>
+                    <a href="login.html">Login</a>
+                </li>
 
-                        <!-- Combo 3 -->
-                        <div class="combo-card">
-                            <img src="Images/Burger (1).png">
-                            <h3>Burger + Fries</h3>
-                            <p>Perfect Snack Combo</p>
-                            <h4><span>Rs.399</span>Rs.299</h4>
-                            <button class="button">Order Now</button>
+            </ul>
 
-                        </div>
+        </nav>
 
-                         <!-- Combo 4 -->
-                        <div class="combo-card">
-                            <img src="Images/Burger (1).png">
-                            <h3>Burger + Fries</h3>
-                            <p>Perfect Snack Combo</p>
-                            <h4><span>Rs.399</span>Rs.299</h4>
-                            <button class="button">Order Now</button>
+    </header>
 
-                        </div>
 
-                         <!-- Combo 5 -->
-                        <div class="combo-card">
-                            <img src="Images/Burger (1).png">
-                            <h3>Burger + Fries</h3>
-                            <p>Perfect Snack Combo</p>
-                            <h4><span>Rs.399</span>Rs.299</h4>
-                            <button class="button">Order Now</button>
+    <!-- Main Content -->
+    <main class="page-wrap">
 
-                        </div>
+        <!-- Deal Hero Section -->
+        <section class="deal-hero">
 
-                         <!-- Combo 6 -->
-                        <div class="combo-card">
-                            <img src="Images/Burger (1).png">
-                            <h3>Burger + Fries</h3>
-                            <p>Perfect Snack Combo</p>
-                            <h4><span>Rs.399</span>Rs.299</h4>
-                            <button class="button">Order Now</button>
+            <p class="eyebrow">
+                More flavor for less
+            </p>
 
-                        </div>
-                    </div>
+            <h1>
+                BiteDeals
+            </h1>
 
-                  </section>
+            <p>
+                Good food tastes even better when it comes with a deal.
+            </p>
 
-                  <!-- Deals -->
-                                      <h2 class="section-title">Special Day Offer</h2>
+            <a class="primary-button button-link" href="menu.html">
+                Order now
+            </a>
 
-                   <div class="deal-container">
+        </section>
 
-                   <!-- CARD 1-->
-                    <div class="deal-card red">
-                        <h3>Friday Feast</h3>
-                        <p>50% OFF on Burgers</p>
-                        <span>USe Code: FRI50</span>
-                    </div>
 
-                    <!-- CARD 2-->
-                    <div class="deal-card orange">
-                        <h3>Friday Feast</h3>
-                        <p>50% OFF on Burgers</p>
-                        <span>USe Code: FRI50</span>
-                    </div>
+        <!-- Combo Favorites Section -->
+        <section>
 
-                    <!-- CARD 3-->
-                    <div class="deal-card green">
-                        <h3>Friday Feast</h3>
-                        <p>50% OFF on Burgers</p>
-                        <span>USe Code: FRI50</span>
-                    </div>
+            <!-- Section Heading -->
+            <div class="page-heading compact">
 
-                    <!-- CARD 4-->
-                    <div class="deal-card blue">
-                        <h3>Friday Feast</h3>
-                        <p>50% OFF on Burgers</p>
-                        <span>USe Code: FRI50</span>
-                    </div>
+                <p class="eyebrow">
+                    Made to share
+                </p>
 
-                    <!-- CARD 5-->
-                    <div class="deal-card yellow">
-                        <h3>Friday Feast</h3>
-                        <p>50% OFF on Burgers</p>
-                        <span>USe Code: FRI50</span>
-                    </div>
-
-                    <!-- CARD 6-->
-                    <div class="deal-card purple">
-                        <h3>Friday Feast</h3>
-                        <p>50% OFF on Burgers</p>
-                        <span>USe Code: FRI50</span>
-                    </div>
+                <h2>
+                    Combo favorites
+                </h2>
 
             </div>
 
-                   
 
-            </section>
-             
-       <footer>
+            <!-- Deal Cards -->
+            <p class="status" data-status aria-live="polite"></p>
+            <div class="deal-grid">
+
+                <!-- Combo Card 1 -->
+                <article class="combo-card">
+
+                    <img src="images/Burger.png" alt="Burger combo">
+
+                    <h3>
+                        Burger + Fries
+                    </h3>
+
+                    <p>
+                        A classic cheeseburger with crisp golden fries.
+                    </p>
+
+                    <p class="deal-price">
+                        <del>₹399</del> ₹299
+                    </p>
+
+                    <button class="primary-button" type="button" data-add-to-cart data-product-id="deal-burger-fries" data-product-name="Burger + Fries Combo" data-product-price="299">Add combo</button>
+
+                </article>
+
+
+                <!-- Combo Card 2 -->
+                <article class="combo-card">
+
+                    <img src="images/Burger.png" alt="Double burger combo">
+
+                    <h3>
+                        Double Stack Meal
+                    </h3>
+
+                    <p>
+                        Double the burger, with fries for the ride.
+                    </p>
+
+                    <p class="deal-price">
+                        <del>₹499</del> ₹379
+                    </p>
+
+                    <button class="primary-button" type="button" data-add-to-cart data-product-id="deal-double-stack" data-product-name="Double Stack Meal" data-product-price="379">Add combo</button>
+
+                </article>
+
+
+                <!-- Combo Card 3 -->
+                <article class="combo-card">
+
+                    <img src="images/Burger.png" alt="Family meal">
+
+                    <h3>
+                        Family Feast
+                    </h3>
+
+                    <p>
+                        A generous meal made for sharing.
+                    </p>
+
+                    <p class="deal-price">
+                        <del>₹799</del> ₹599
+                    </p>
+
+                    <button class="primary-button" type="button" data-add-to-cart data-product-id="deal-family-feast" data-product-name="Family Feast" data-product-price="599">Add combo</button>
+
+                </article>
+
+                <!-- Combo Card 4 -->
+                <article class="combo-card">
+                    <img src="images/Burger.png" alt="Crispy chicken burger combo">
+                    <h3>Crispy Chicken Meal</h3>
+                    <p>A crunchy chicken burger with golden fries.</p>
+                    <p class="deal-price"><del>Rs. 429</del> Rs. 329</p>
+                    <button class="primary-button" type="button" data-add-to-cart data-product-id="deal-crispy-chicken" data-product-name="Crispy Chicken Meal" data-product-price="329">Add combo</button>
+                </article>
+
+                <!-- Combo Card 5 -->
+                <article class="combo-card">
+                    <img src="images/Burger.png" alt="Barbecue smash burger combo">
+                    <h3>BBQ Smash Combo</h3>
+                    <p>A smoky barbecue burger with fries and a drink.</p>
+                    <p class="deal-price"><del>Rs. 479</del> Rs. 359</p>
+                    <button class="primary-button" type="button" data-add-to-cart data-product-id="deal-bbq-smash" data-product-name="BBQ Smash Combo" data-product-price="359">Add combo</button>
+                </article>
+
+                <!-- Combo Card 6 -->
+                <article class="combo-card">
+                    <img src="images/Burger.png" alt="Spicy paneer burger combo">
+                    <h3>Spicy Paneer Combo</h3>
+                    <p>A warmly spiced paneer burger served with fries.</p>
+                    <p class="deal-price"><del>Rs. 389</del> Rs. 299</p>
+                    <button class="primary-button" type="button" data-add-to-cart data-product-id="deal-spicy-paneer" data-product-name="Spicy Paneer Combo" data-product-price="299">Add combo</button>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Special Offer Banner -->
+        <section class="offer-banner">
+
+            <h2>
+                Friday Feast
+            </h2>
+
+            <p>
+                Take 50% off burgers with code
+                <strong>FRI50</strong>
+            </p>
+
+            <a href="menu.html">
+                Find your favorite →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer>
+
         <div class="footer-container">
-            <div class="footer-box">
-                <h2>Bite <span>Box</span></h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+
+            <!-- Footer Brand -->
+            <div>
+
+                <h2>
+                    Bite<span>Box</span>
+                </h2>
+
+                <p>
+                    Good food. Good mood.
+                </p>
+
             </div>
-            <div class="footer-box">
-                <H3>Quick Links</H3>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="menu.html">Menu</a></li>
-                    <li><a href="biteDeals.html">Deals</a></li>
-                    <li><a href="cart.html">Cart</a></li>
-                </ul>
+
+
+            <!-- Quick Links -->
+            <div>
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="biteDeals.html">Deals</a>
+                <a href="cart.html">Cart</a>
+
             </div>
-            <div class="footer-box">
-                <h3>Contact</h3>
-                <p>Email: priyanka.vibhute@itvedant.com</p>
-                <p>Phone No: 787545544555</p>
+
+
+            <!-- Contact Section -->
+            <div>
+
+                <h3>
+                    Contact
+                </h3>
+
+                <p>
+                    Fresh food, delivered with care.
+                </p>
+
             </div>
-            <div class="footer-box">
-                <h3>Follow us</h3>
-                <div class="special-icons">
-                    <a href=""><i class="fa-brands fa-instagram"></i></a>
-                    <a href=""><i class="fa-brands fa-facebook"></i></a>
-                    <a href=""><i class="fa-brands fa-whatsapp"></i></a>
-                </div>
-            </div>
+
         </div>
+
 
         <!-- Copyright Section -->
         <div class="footer-bottom">
-            <p>BiteBox | All Rights Reserved</p>
+
+            BiteBox · All rights reserved
+
         </div>
+
     </footer>
 
-    <script src="js/scripts.js"></script>
-    </body>
-    </html>
+</body>
+
+</html>

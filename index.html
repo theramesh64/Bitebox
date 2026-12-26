@@ -1,114 +1,170 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale = 1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BiteBox</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
-        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="description"
+          content="Fresh burgers and great food delivered fast by BiteBox.">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" href="Images/favicon.png" type="images/x-icon">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
-</head>
-
+    <script defer src="js folder/auth.js"></script>
+    <script defer src="js folder/script.js"></script>
+    </head>
 <body>
-    <!-- Header Section has started -->
+
+    <!-- Header Section -->
     <header>
+
+        <!-- Navigation Bar -->
         <nav>
-            <div>
-                <!-- <h2>Bite<span style="color :rgba(236, 84, 84, 0.884);">Box</span></h2> -->
-                <img src="Images/BiteBox_logo_BckgroundWhite.png" alt="Logo" width="100px" title="BiteBox logo" />
-                <ul>
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="Menu.html">Menu</a></li>
-                    <li><a href="BiteDeals.html">BiteDeals</a></li>
-                    <li><a href="Cart.html">Cart <i class="fa-solid fa-cart-shopping"></i></a></li>
-                    <li><a href="Login.html">Login <i class="fa-solid fa-right-to-bracket"></i></a></li>
-                </ul>
-            </div>
+            <!-- Brand Logo -->
+            <a class="brand" href="index.html">Bite<span>Box</span>
+            </a>
+
+            <!-- Mobile Navigation Toggle -->
+            <button class="nav-toggle" type="button" data-nav-toggle aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <!-- Navigation Links -->
+            <ul>
+                <li> <a class="active" href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a> </li>
+                <li><a href="biteDeals.html">BiteDeals</a></li>
+
+                <li>
+                    <a href="cart.html"> Cart <span class="cart-count" data-cart-count>0</span></a>
+                </li>
+
+                <li><a href="login.html">Login</a></li>
+            </ul>
+
         </nav>
 
     </header>
-    <!-- Hero Section-->
-    <section class="hero">
-        <div class="hero-content">
-            <h1> Delicious food delivered fast</h1>
-            <p> Order your favourite meals anytime and anywhere</p>
-            <button>Order Now</button>
-        </div>
-    </section>
-
-    <!-- Video Section -->
-    <section class="video-section">
-
-        <!-- Left Side -->
-        <div class="video-text">
-            <h2>Our Food Story</h2>
-            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum quasi error neque repellat. Facilis
-                laudantium, reprehenderit eos ut porro laboriosam.</p>
-
-        </div>
-
-        <!-- Right Side -->
-        <div class="video-box">
-            <video src="video/BurgerVideo.mp4" controls autoplay loop muted></video>
-
-        </div>
 
 
-    </section>
+    <!-- Main Content -->
+    <main>
 
-    <!-- About Section -->
-    <section class="about">
-        <h2> Who we are?</h2>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam sit voluptate, nobis officia similique nam
-            aut fuga illum aliquam quibusdam in repellendus? Quaerat distinctio, ratione provident minus, nulla numquam
-            delectus quasi molestiae dolorum libero sint.
-        </p>
-    </section>
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">Made fresh. Delivered happy.
+                </p>
+
+                <h1>Good food, great mood.</h1>
+
+                <p>Your next favorite meal is only a few clicks away.
+                </p>
+
+                <a class="primary-button button-link" href="menu.html">Explore the menu
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Home Introduction Section -->
+        <section class="home-intro">
+
+            <p class="eyebrow">Welcome to BiteBox
+            </p>
+
+            <h2> Comfort food, done right.
+            </h2>
+
+            <p>From juicy burgers to satisfying combos, we make the food
+                you crave with fresh ingredients and plenty of flavor.
+            </p>
+
+            <a class="text-link" href="biteDeals.html">
+                See today's deals →
+            </a>
+
+        </section>
+
+
+        <!-- Video Section -->
+        <section class="video-section">
+
+            <!-- Video Description -->
+            <div class="video-text">
+
+                <p class="eyebrow"> Behind every bite
+                </p>
+
+                <h2>Made with care,<br>
+                    served with a smile.
+                </h2>
+
+                <p>We keep things simple: fresh ingredients, bold flavors,
+                    and food that brings people together.
+                </p>
+
+            </div>
+
+
+            <!-- Burger Video -->
+            <div class="video-box">
+
+                <video controls muted playsinline
+                       poster="images/Banner.png">
+
+                    <source src="video/Burger-video.mp4"
+                            type="video/mp4">
+
+                    Your browser does not support video playback.
+
+                </video>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
     <!-- Footer Section -->
     <footer>
+
         <div class="footer-container">
-            <div class="footer-box">
-                <h2>Bite <span>Box</span></h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+
+            <!-- Footer Brand -->
+            <div>
+                <h2>Bite<span>Box</span></h2>
+                <p>Good food. Good mood.</p>
+
             </div>
-            <div class="footer-box">
-                <H3>Quick Links</H3>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="menu.html">Menu</a></li>
-                    <li><a href="biteDeals.html">Deals</a></li>
-                    <li><a href="cart.html">Cart</a></li>
-                </ul>
+
+
+            <!-- Quick Links -->
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="biteDeals.html">Deals</a>
+                <a href="cart.html">Cart</a>
             </div>
-            <div class="footer-box">
+
+
+            <!-- Contact Section -->
+            <div>
                 <h3>Contact</h3>
-                <p>Email: rameshwartiwari07514@gmail.com</p>
-                <p>Phone No: 7304184372</p>
+                <p> Fresh food, delivered with care. </p>
+                <a href="login.html">Your account</a>
             </div>
-            <div class="footer-box">
-                <h3>Follow us</h3>
-                <div class="special-icons">
-                    <a href=""><i class="fa-brands fa-instagram"></i></a>
-                    <a href=""><i class="fa-brands fa-facebook"></i></a>
-                    <a href=""><i class="fa-brands fa-whatsapp"></i></a>
-                </div>
-            </div>
+
         </div>
+
 
         <!-- Copyright Section -->
-        <div class="footer-bottom">
-            <p>BiteBox | All Rights Reserved</p>
-        </div>
-    </footer>
-    <script src="js/scripts.js"></script>
-</body>
+        <div class="footer-bottom"> BiteBox · All rights reserved </div>
 
+    </footer>
+</body>
 </html>
